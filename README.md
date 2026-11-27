@@ -8,6 +8,14 @@
   Independent systems engineering laboratory building autonomous agent infrastructure, low-level protocol parsers, automotive calibration tooling, and offline-first telemetry utilities. Every project prioritizes minimal runtime overhead, explicit data flow, and full local operability without unnecessary cloud lock-in.
 </p>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./photos/Skills_Animation_Dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./photos/Skills_Animation_White.gif" />
+    <img alt="kaivylabs tech stack" src="./photos/Skills_Animation_Dark.gif" width="440" />
+  </picture>
+</div>
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -37,29 +45,17 @@
   </tr>
 </table>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./photos/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./photos/stats-light.svg" />
+    <img alt="kaivyy telemetry" src="./photos/stats-light.svg" width="100%" />
+  </picture>
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=kaivyy&label=profile+views&color=318259&style=flat-square" alt="profile views" />
+</p>
+
 <div align="center">
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./photos/Skills_Animation_Dark.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="./photos/Skills_Animation_White.gif" />
-  <img alt="kaivylabs tech stack" src="./photos/Skills_Animation_Dark.gif" width="440" />
-</picture>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./photos/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./photos/stats-light.svg" />
-  <img alt="kaivyy telemetry" src="./photos/stats-light.svg" width="100%" />
-</picture>
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=kaivyy&label=profile+views&color=318259&style=flat-square" alt="profile views" />
-
-<br /><br />
 
 ```
 kaivy / kaivylabs
